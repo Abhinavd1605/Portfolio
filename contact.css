@@ -1,0 +1,186 @@
+.journal #contact.contact-page {
+  display: block;
+  min-height: 100svh;
+  padding: clamp(105px, 14vh, 145px) 8vw 48px;
+  background: var(--pulp), var(--sheet);
+  background-blend-mode: multiply;
+  color: var(--print);
+}
+
+.contact-layout,
+.contact-links,
+.contact-return {
+  max-width: 1080px;
+  margin-inline: auto;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: clamp(28px, 7vw, 110px);
+}
+
+.contact-eyebrow {
+  color: var(--rust);
+  font: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.contact-intro h1 {
+  margin: 16px 0 24px;
+  font: 470 clamp(65px, 9vw, 134px)/0.98 var(--serif);
+  letter-spacing: -0.075em;
+}
+
+.contact-intro h1 i {
+  color: var(--rust);
+  font:
+    italic 1em "Instrument Serif",
+    serif;
+}
+
+.journal #contact .contact-name {
+  font: 500 clamp(19px, 2.2vw, 30px)/1.2 var(--serif);
+  margin: 0;
+  color: var(--print);
+}
+
+.journal #contact .contact-role {
+  color: #40544b;
+  margin: 5px 0 24px;
+}
+
+.contact-email > a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.26em;
+  overflow-wrap: anywhere;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.contact-actions > * {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  border-radius: 32px;
+  border: 1px solid var(--print);
+  padding: 10px 18px;
+  font-weight: 660;
+  font-size: 14px;
+}
+
+.contact-actions .contact-send {
+  background: var(--print);
+  color: var(--sheet);
+}
+
+.contact-actions button {
+  color: var(--print);
+}
+.contact-actions > :hover {
+  background: var(--rust);
+  border-color: var(--rust);
+  color: white;
+}
+.journal #contact .contact-status {
+  min-height: 1.6em;
+  color: var(--print);
+  font-size: 13px;
+  margin: 6px 0 0;
+}
+
+.contact-postcard {
+  margin: 0;
+  padding: 12px;
+  transform: rotate(2.5deg);
+  background: #fffbef;
+  box-shadow:
+    2px 4px 8px #2c3b2526,
+    4px 14px 28px #2c3b2520;
+}
+
+.contact-postcard img {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  object-position: center 38%;
+}
+.contact-postcard figcaption {
+  padding: 8px 4px 0;
+  text-align: center;
+  font:
+    520 clamp(21px, 2.3vw, 34px) "Caveat Variable",
+    cursive;
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-block: 1px solid #18373455;
+  margin-top: 34px;
+}
+
+.contact-links a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+  padding: 19px 20px;
+  min-height: 64px;
+}
+
+.contact-links a + a {
+  border-left: 1px solid #18373455;
+}
+.contact-links strong {
+  font: 500 25px var(--serif);
+}
+.contact-links a > span:nth-child(2) {
+  grid-row: 2;
+  font-size: 13px;
+}
+.contact-arrow {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+}
+.contact-links a:hover,
+.contact-email > a:hover,
+.contact-return:hover {
+  color: var(--rust);
+}
+.contact-return {
+  display: block;
+  margin-top: 25px;
+  font-weight: 650;
+  font-size: 13px;
+}
+
+@media (max-width: 720px) {
+  .journal #contact.contact-page {
+    padding: 100px 7vw 36px;
+  }
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .contact-postcard {
+    width: min(92%, 350px);
+    margin: 0 auto;
+  }
+  .contact-links {
+    grid-template-columns: 1fr;
+  }
+  .contact-links a + a {
+    border-left: 0;
+    border-top: 1px solid #18373455;
+  }
+}

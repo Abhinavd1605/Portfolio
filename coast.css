@@ -1,0 +1,385 @@
+﻿:root {
+  --lime: #ffb777;
+  --blue: #995233;
+  --ink: #122422;
+  --paper: #fff9e9;
+  --serif: "Fraunces Variable", Georgia, serif;
+}
+body {
+  overflow: hidden;
+  background: #172b2b !important;
+}
+#space {
+  z-index: 0;
+  touch-action: none;
+  cursor: grab;
+  animation: none;
+}
+#space:active {
+  cursor: grabbing;
+}
+header {
+  background: linear-gradient(#14252d70, transparent);
+  padding: 0 4.5vw;
+  height: 110px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font: 540 29px var(--serif);
+  letter-spacing: -1.6px;
+  text-shadow: 0 2px 10px #0006;
+}
+.chapters,
+.enter,
+.journey > button,
+.atlas button {
+  border-radius: 80px;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+.chapters {
+  background: #152a2ba1;
+  border: 1px solid #fff8;
+  padding: 12px 22px;
+  backdrop-filter: blur(10px);
+  font-size: 14px;
+}
+.switch,
+.back {
+  padding: 12px;
+  font-size: 14px;
+  text-shadow: 0 1px 4px #122;
+}
+.vista {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(transparent 50%, #05141355 73%, #071917cf);
+}
+.vista a,
+.vista button,
+.directory {
+  pointer-events: auto;
+}
+.caption,
+.journey,
+.hint {
+  position: absolute;
+  bottom: 9%;
+  left: 5.5vw;
+}
+.caption {
+  animation: appear 0.6s;
+}
+.caption small {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-shadow: 0 1px 6px #132;
+}
+.caption u {
+  height: 1px;
+  width: 44px;
+  background: #fffa;
+}
+.caption h1 {
+  font: 400 clamp(54px, 7vw, 144px)/1.1 var(--serif);
+  letter-spacing: -0.065em;
+  margin: 12px 0 29px -0.04em;
+  text-shadow: 0 3px 26px #07181144;
+}
+.enter {
+  font-weight: 650;
+  background: var(--paper);
+  color: #15231f;
+  padding: 15px 24px;
+  gap: 29px;
+  font-size: 15px;
+}
+.enter span,
+.journey > button {
+  font: 23px Arial;
+}
+.enter:hover,
+.journey > button:hover {
+  background: #ffc28c;
+  color: #132721;
+}
+.journey {
+  left: auto;
+  right: 5vw;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.journey > button {
+  height: 54px;
+  width: 54px;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid #fff9;
+  background: #10232140;
+}
+.ticks,
+.hint {
+  display: flex;
+  align-items: center;
+}
+.ticks button {
+  border: none;
+  padding: 18px 7px;
+}
+.ticks span {
+  display: block;
+  background: #fffa;
+  width: 7px;
+  height: 7px;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+.ticks button[aria-current] span {
+  width: 29px;
+  background: #fff;
+}
+.hint {
+  left: auto;
+  right: 5%;
+  bottom: calc(9% + 78px);
+  gap: 9px;
+  color: #fffc;
+  font-size: 13px;
+}
+.atlas {
+  background: #172c2a;
+  border: 1px solid #fff4;
+  padding: 16px 26px;
+  border-radius: 20px;
+}
+.atlas h3,
+.journal h2 {
+  font-family: var(--serif);
+  letter-spacing: -0.045em;
+}
+.destination {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #fff3;
+}
+.destination a {
+  border: 0;
+  padding: 18px 0;
+  width: auto;
+}
+.destination a + a {
+  color: #ffd2a2;
+}
+.atlas > button {
+  margin-top: 15px;
+}
+header.solid {
+  background: #122623;
+  height: 82px;
+}
+.journal {
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  background: #132b29;
+  outline: none;
+}
+.journal section,
+.journal .engine {
+  background: radial-gradient(ellipse at 75% 40%, #304b43, #122522);
+}
+.journal .story {
+  color: #122623;
+}
+.journal section:not(#anatomy) {
+  padding: 120px 9vw 90px;
+}
+.catalog a,
+.directory a {
+  display: flex;
+  align-items: center;
+  gap: 4vw;
+  padding: 21px 0;
+  border-top: 1px solid #fff5;
+}
+.catalog strong {
+  flex: 1;
+  font: 400 2.1vw var(--serif);
+}
+.directory {
+  position: absolute;
+  top: 20%;
+  right: 8%;
+  width: 30%;
+}
+.flat {
+  background: linear-gradient(140deg, #4e665f, #132423);
+}
+.flat .caption h1 {
+  font-size: 6vw;
+}
+@media (max-width: 800px) {
+  header,
+  header.solid {
+    height: 78px;
+  }
+  .brand {
+    font-size: 22px;
+    gap: 5px;
+  }
+  .brand svg {
+    width: 30px;
+  }
+  .chapters {
+    font-size: 12px;
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .switch {
+    display: none;
+  }
+  .back {
+    font-size: 11px;
+    padding: 0;
+  }
+  .vista {
+    background: linear-gradient(transparent 48%, #071917ec);
+  }
+  .caption {
+    bottom: 16%;
+    left: 6vw;
+  }
+  .caption h1 {
+    font-size: 10.5vw;
+    margin: 10px 0 20px;
+  }
+  .caption small {
+    font-size: 10px;
+    gap: 9px;
+  }
+  .journey {
+    bottom: 4%;
+    left: 6vw;
+    right: 6vw;
+    justify-content: space-between;
+  }
+  .hint {
+    display: none;
+  }
+  .enter {
+    padding: 11px 18px;
+    font-size: 13px;
+  }
+  .journey > button {
+    height: 44px;
+    width: 44px;
+  }
+  .directory {
+    left: 6%;
+    top: 12%;
+    width: 88%;
+    max-height: 45%;
+    overflow: auto;
+  }
+  .directory a {
+    padding: 10px;
+  }
+  .catalog strong {
+    font-size: 18px;
+  }
+  .atlas {
+    font-size: 12px;
+    padding: 12px;
+  }
+  .journal section:not(#anatomy) {
+    padding: 98px 6vw 60px;
+  }
+}
+@media (max-height: 540px) {
+  .caption {
+    bottom: 7%;
+  }
+  .caption h1 {
+    font-size: 7vw;
+    margin: 8px 0;
+  }
+  .journey {
+    left: auto;
+    bottom: 7%;
+    gap: 4px;
+  }
+  .hint {
+    display: none;
+  }
+  .directory {
+    width: 40%;
+    left: auto;
+  }
+}
+.pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  border: 1px solid #fff9;
+  border-radius: 26px;
+  background: #152828ac;
+  padding: 8px 9px;
+  font: var(--mono);
+  box-shadow: 0 2px 12px #0002;
+}
+.pin span {
+  display: none;
+}
+.pin:hover span,
+.pin:focus-visible span {
+  display: inline;
+  margin-left: 8px;
+}
+.pin:after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  height: 21px;
+  left: 50%;
+  border-left: 1px solid white;
+}
+@media (max-width: 650px) {
+  .pin {
+    display: none;
+  }
+}
+.vista {
+  background:
+    linear-gradient(0deg, #031515dd, transparent 38%),
+    radial-gradient(ellipse at bottom left, #081d1c99, transparent 57%);
+}
+.vista.flat {
+  background: #243936;
+}
+header {
+  background: linear-gradient(#112735a1, transparent);
+}
+@media (max-width: 420px) {
+  .journal .engine {
+    padding-top: 104px;
+  }
+  .brand {
+    font-size: 19px;
+  }
+  .brand svg {
+    width: 23px;
+  }
+  .back {
+    font-size: 10px;
+  }
+  .chapters {
+    padding: 9px;
+  }
+  .solid .brand svg {
+    display: none;
+  }
+}
